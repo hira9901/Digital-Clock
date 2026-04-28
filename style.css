@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(130, 248, 130);
+}
+
+.main{
+    border: 2px solid black;
+    width: 400px;
+    height: 200px;
+    position: relative;
+    top: 200px;
+    left: 500px;
+    border-radius: 40px;
+    background-color: white ;
+}
+
+#time{
+    text-align: center;
+    font-size: 70px;
+    color:black;
+
+}
